@@ -1,0 +1,1 @@
+window.SH={W:900,H:540,SPEED:245,R:15};
