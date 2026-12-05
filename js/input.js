@@ -1,0 +1,1 @@
+window.Input=class{constructor(){this.k={};let map={ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right',ArrowUp:'up',w:'up',ArrowDown:'down',s:'down'};onkeydown=e=>{if(map[e.key]){e.preventDefault();this.k[map[e.key]]=true}if(e.key==='Escape')window.dispatchEvent(new Event('pause-game'))};onkeyup=e=>{if(map[e.key])this.k[map[e.key]]=false}}};
