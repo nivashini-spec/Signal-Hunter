@@ -1,0 +1,1 @@
+window.HUD={screen(id){['home','levels','game'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))},stats(s,t,l,g,total){score.textContent=s;time.textContent=Math.ceil(t);lives.textContent=l;count.textContent=g+' / '+total+' ✦'},overlay(id,on){document.getElementById(id).classList.toggle('hidden',!on)}};
