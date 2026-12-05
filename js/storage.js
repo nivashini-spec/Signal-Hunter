@@ -1,0 +1,1 @@
+window.Progress={read(){try{return JSON.parse(localStorage.getItem('sh-progress'))||{open:1,best:{}}}catch(e){return{open:1,best:{}}}},save(d){try{localStorage.setItem('sh-progress',JSON.stringify(d))}catch(e){}},win(i,s){let d=this.read();d.open=Math.max(d.open,Math.min(5,i+2));d.best[i]=Math.max(d.best[i]||0,s);this.save(d)}};
