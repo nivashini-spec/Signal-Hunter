@@ -1,0 +1,1 @@
+window.U={clamp:(v,a,b)=>Math.max(a,Math.min(b,v)),rand:(a,b)=>Math.random()*(b-a)+a,hit:(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)<a.r+b.r,dist:(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)};
